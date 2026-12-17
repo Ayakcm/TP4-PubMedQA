@@ -1,0 +1,20 @@
+{
+  "run": "R1",
+  "lr": 0.001,
+  "rank": 2,
+  "generations": 8,
+  "epochs": 2,
+  "seed": 42,
+  "batch": 8,
+  "clip": 0.2,
+  "updates": 2,
+  "optimizer": "AdamW",
+  "kl": 0,
+  "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "max_tokens": 384,
+  "seconds": 0.2298078000003443,
+  "mean_reward": 0.540625,
+  "peak_gpu_mib": null,
+  "accuracy": 0.55,
+  "macro_f1": 0.23655913978494625
+}

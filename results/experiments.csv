@@ -1,0 +1,5 @@
+run,lr,rank,generations,epochs,seed,batch,clip,updates,optimizer,kl,base,max_tokens,seconds,mean_reward,peak_gpu_mib,accuracy,macro_f1
+R1,0.001,2,8,2,42,8,0.2,2,AdamW,0,HuggingFaceTB/SmolLM2-135M-Instruct,384,0.2298078000003443,0.540625,,0.55,0.23655913978494625
+R2,0.004,2,8,2,42,8,0.2,2,AdamW,0,HuggingFaceTB/SmolLM2-135M-Instruct,384,0.2124705999995058,0.5442708333333334,,0.55,0.23655913978494625
+R3,0.004,2,16,2,42,8,0.2,2,AdamW,0,HuggingFaceTB/SmolLM2-135M-Instruct,384,0.23245280000082857,0.540625,,0.55,0.23655913978494625
+R4,0.004,2,16,4,42,8,0.2,2,AdamW,0,HuggingFaceTB/SmolLM2-135M-Instruct,384,0.4359394000002794,0.5453125,,0.55,0.23655913978494625
