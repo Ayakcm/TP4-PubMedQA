@@ -1,0 +1,15 @@
+{
+ "run": 1,
+ "config": {
+  "lr": 5e-06,
+  "rank": 8,
+  "balanced": false,
+  "epochs": 1,
+  "steps": 24
+ },
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "sha256": "c43b35cd20413ff968f7fb7670d242eb1528e20d311723ca38b70506f89d5eed",
+ "split_hash": "9e610f1d92f74ecab7845000834b0e3cbf37b808d513de6f58ab5808c69ec48f",
+ "validation_pass": false
+}

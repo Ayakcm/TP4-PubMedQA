@@ -1,0 +1,2385 @@
+{
+ "config": {
+  "lr": 5e-06,
+  "rank": 8,
+  "balanced": false,
+  "epochs": 1,
+  "steps": 24
+ },
+ "train_rows": 600,
+ "seconds": 68.97110983799985,
+ "steps": 24,
+ "trainable": 2179072,
+ "lora_B_norm": 0.015852092043063582,
+ "gpu_peak_mib": 6634.380859375,
+ "mean_reward": 0.484375,
+ "history": [
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 0.0,
+   "num_tokens": 3660.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.6137800216674805,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.0033333333333333335,
+   "step": 1
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 5e-06,
+   "num_tokens": 7248.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 1.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 1.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.1072574853897095,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.006666666666666667,
+   "step": 2
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 4.782608695652174e-06,
+   "num_tokens": 10372.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.6762351989746094,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.01,
+   "step": 3
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 4.937014579772949,
+   "learning_rate": 4.565217391304348e-06,
+   "num_tokens": 13356.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.375,
+   "rewards/binary_reward/std": 0.5175492167472839,
+   "reward": 0.375,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.5789856910705566,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.013333333333333334,
+   "step": 4
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 4.347826086956522e-06,
+   "num_tokens": 16500.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 0.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 2.0755417346954346,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.016666666666666666,
+   "step": 5
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 3.495912790298462,
+   "learning_rate": 4.130434782608696e-06,
+   "num_tokens": 19436.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.875,
+   "rewards/binary_reward/std": 0.3535533845424652,
+   "reward": 0.875,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.046697586774826,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.02,
+   "step": 6
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 6.282638072967529,
+   "learning_rate": 3.91304347826087e-06,
+   "num_tokens": 21552.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.375,
+   "rewards/binary_reward/std": 0.5175492167472839,
+   "reward": 0.375,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.1534507274627686,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.023333333333333334,
+   "step": 7
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 3.9577460289001465,
+   "learning_rate": 3.6956521739130436e-06,
+   "num_tokens": 25000.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.125,
+   "rewards/binary_reward/std": 0.3535533845424652,
+   "reward": 0.125,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 2.476613998413086,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.02666666666666667,
+   "step": 8
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 6.830379486083984,
+   "learning_rate": 3.4782608695652175e-06,
+   "num_tokens": 27324.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.5773502588272095,
+   "frac_reward_zero_std": 0.0,
+   "entropy": 1.395422801375389,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.03,
+   "step": 9
+  },
+  {
+   "loss": -0.0,
+   "grad_norm": 5.392287731170654,
+   "learning_rate": 3.2608695652173914e-06,
+   "num_tokens": 29388.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.125,
+   "rewards/binary_reward/std": 0.3535533845424652,
+   "reward": 0.125,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.8809874355793,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.03333333333333333,
+   "step": 10
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 5.187370777130127,
+   "learning_rate": 3.043478260869566e-06,
+   "num_tokens": 33048.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.625,
+   "rewards/binary_reward/std": 0.5175492167472839,
+   "reward": 0.625,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.1177018880844116,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.03666666666666667,
+   "step": 11
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 7.149570941925049,
+   "learning_rate": 2.8260869565217393e-06,
+   "num_tokens": 35816.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.5,
+   "frac_reward_zero_std": 0.0,
+   "entropy": 2.0431559532880783,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.04,
+   "step": 12
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 2.6086956521739132e-06,
+   "num_tokens": 38696.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 1.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 1.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 0.9117729663848877,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.043333333333333335,
+   "step": 13
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 2.391304347826087e-06,
+   "num_tokens": 41712.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 1.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 1.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.02046300470829,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.04666666666666667,
+   "step": 14
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 2.173913043478261e-06,
+   "num_tokens": 44468.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 0.760765790939331,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.05,
+   "step": 15
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 4.875608444213867,
+   "learning_rate": 1.956521739130435e-06,
+   "num_tokens": 48728.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.25,
+   "rewards/binary_reward/std": 0.4629100561141968,
+   "reward": 0.25,
+   "reward_std": 0.28867512941360474,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 2.0484652519226074,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.05333333333333334,
+   "step": 16
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 1.7391304347826088e-06,
+   "num_tokens": 52000.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.4910171329975128,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.056666666666666664,
+   "step": 17
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 1.521739130434783e-06,
+   "num_tokens": 55352.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.7234598398208618,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.06,
+   "step": 18
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 1.3043478260869566e-06,
+   "num_tokens": 57784.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.488878846168518,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.06333333333333334,
+   "step": 19
+  },
+  {
+   "loss": -0.0,
+   "grad_norm": 5.53258752822876,
+   "learning_rate": 1.0869565217391306e-06,
+   "num_tokens": 60992.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.125,
+   "rewards/binary_reward/std": 0.3535533845424652,
+   "reward": 0.125,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 2.0202028453350067,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.06666666666666667,
+   "step": 20
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 8.5987548828125,
+   "learning_rate": 8.695652173913044e-07,
+   "num_tokens": 63568.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.375,
+   "rewards/binary_reward/std": 0.5175492167472839,
+   "reward": 0.375,
+   "reward_std": 0.5386751294136047,
+   "frac_reward_zero_std": 0.0,
+   "entropy": 2.888596773147583,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.07,
+   "step": 21
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 6.521739130434783e-07,
+   "num_tokens": 66792.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 0.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 2.614428997039795,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.07333333333333333,
+   "step": 22
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 4.494278907775879,
+   "learning_rate": 4.347826086956522e-07,
+   "num_tokens": 70424.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.875,
+   "rewards/binary_reward/std": 0.3535533845424652,
+   "reward": 0.875,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.4658784866333008,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.07666666666666666,
+   "step": 23
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 2.173913043478261e-07,
+   "num_tokens": 73564.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 2.0764448940753937,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.08,
+   "step": 24
+  }
+ ],
+ "run": 1,
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "sha256": "c43b35cd20413ff968f7fb7670d242eb1528e20d311723ca38b70506f89d5eed",
+ "resumed_from": null,
+ "elapsed_with_reload": 87.84833145141602,
+ "validation": {
+  "accuracy": 0.5583333333333333,
+  "macro_f1": 0.2537108537108537,
+  "balanced_accuracy": 0.34146341463414637,
+  "min_recall": 0.0,
+  "invalid_rate": 0.0,
+  "counts": {
+   "yes": 119,
+   "no": 1,
+   "maybe": 0,
+   "invalid": 0
+  },
+  "peak_share": 0.9916666666666667,
+  "confusion": [
+   [
+    66,
+    0,
+    0,
+    0
+   ],
+   [
+    40,
+    1,
+    0,
+    0
+   ],
+   [
+    13,
+    0,
+    0,
+    0
+   ]
+  ],
+  "per_class": {
+   "yes": {
+    "precision": 0.5546218487394958,
+    "recall": 1.0,
+    "f1": 0.7135135135135136,
+    "support": 66
+   },
+   "no": {
+    "precision": 1.0,
+    "recall": 0.024390243902439025,
+    "f1": 0.047619047619047616,
+    "support": 41
+   },
+   "maybe": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 13
+   }
+  },
+  "mean_ms": 104.48307189165955,
+  "predictions": [
+   {
+    "pmid": "11926574",
+    "question": "Are hepatitis G virus and TT virus involved in cryptogenic chronic liver disease?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.10476750002817,
+    "probabilities": {
+     "yes": 0.9919407367706299,
+     "no": 0.0017470776801928878,
+     "maybe": 0.006312229670584202
+    },
+    "label_mass": 0.9997612833976746
+   },
+   {
+    "pmid": "16909975",
+    "question": "Can dose reduction to one parotid gland prevent xerostomia?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.10476750002817,
+    "probabilities": {
+     "yes": 0.8546140789985657,
+     "no": 0.07444225996732712,
+     "maybe": 0.07094370573759079
+    },
+    "label_mass": 0.9985989332199097
+   },
+   {
+    "pmid": "16392897",
+    "question": "BCRABL transcript detection by quantitative real-time PCR : are correlated results possible from homebrew assays?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.03062849991784,
+    "probabilities": {
+     "yes": 0.9914844036102295,
+     "no": 0.004706677049398422,
+     "maybe": 0.0038089246954768896
+    },
+    "label_mass": 0.9997726082801819
+   },
+   {
+    "pmid": "17062225",
+    "question": "Thoracic and thoracoabdominal aneurysm repair: is reimplantation of spinal cord arteries a waste of time?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.03062849991784,
+    "probabilities": {
+     "yes": 0.5571784973144531,
+     "no": 0.3707974851131439,
+     "maybe": 0.07202399522066116
+    },
+    "label_mass": 0.9989120960235596
+   },
+   {
+    "pmid": "9745063",
+    "question": "Is laparoscopic sonography a reliable and sensitive procedure for staging colorectal cancer?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 97.05957049993685,
+    "probabilities": {
+     "yes": 0.999627947807312,
+     "no": 2.7319343644194305e-05,
+     "maybe": 0.00034476237487979233
+    },
+    "label_mass": 0.9999760985374451
+   },
+   {
+    "pmid": "16361634",
+    "question": "Women with synchronous primary cancers of the endometrium and ovary: do they have Lynch syndrome?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 97.05957049993685,
+    "probabilities": {
+     "yes": 0.9531410932540894,
+     "no": 0.012147417291998863,
+     "maybe": 0.03471152484416962
+    },
+    "label_mass": 0.9987542033195496
+   },
+   {
+    "pmid": "10811329",
+    "question": "Are 99mTc leukocyte scintigraphy and SBFT studies useful in children suspected of having inflammatory bowel disease?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.18248600006063,
+    "probabilities": {
+     "yes": 0.9992017149925232,
+     "no": 0.00018617813475430012,
+     "maybe": 0.0006121639162302017
+    },
+    "label_mass": 0.9999679923057556
+   },
+   {
+    "pmid": "18708308",
+    "question": "Can surgeon familiarization with current evidence lead to a change in practice?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.18248600006063,
+    "probabilities": {
+     "yes": 0.9903811812400818,
+     "no": 0.004848244599997997,
+     "maybe": 0.0047705830074846745
+    },
+    "label_mass": 0.9998183250427246
+   },
+   {
+    "pmid": "17276182",
+    "question": "Stretch-sensitive KCNQ1 mutation A link between genetic and environmental factors in the pathogenesis of atrial fibrillation?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 84.64336800000183,
+    "probabilities": {
+     "yes": 0.9825770258903503,
+     "no": 0.008076154626905918,
+     "maybe": 0.009346861392259598
+    },
+    "label_mass": 0.9999240040779114
+   },
+   {
+    "pmid": "22205377",
+    "question": "Some aspects of social exclusion: do they influence suicide mortality?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 84.64336800000183,
+    "probabilities": {
+     "yes": 0.9989023208618164,
+     "no": 0.00047243552398867905,
+     "maybe": 0.0006252225139178336
+    },
+    "label_mass": 0.999957263469696
+   },
+   {
+    "pmid": "10922093",
+    "question": "Does open access endoscopy close the door to an adequately informed patient?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 88.20009600003687,
+    "probabilities": {
+     "yes": 0.7050618529319763,
+     "no": 0.2370360940694809,
+     "maybe": 0.05790209770202637
+    },
+    "label_mass": 0.999067485332489
+   },
+   {
+    "pmid": "21346501",
+    "question": "Can students' scores on preclerkship clinical performance examinations predict that they will fail a senior clinical performance examination?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 88.20009600003687,
+    "probabilities": {
+     "yes": 0.9999247789382935,
+     "no": 1.0629277312546037e-05,
+     "maybe": 6.458254210883752e-05
+    },
+    "label_mass": 0.9999921917915344
+   },
+   {
+    "pmid": "21481154",
+    "question": "Improvements in survival of gynaecological cancer in the Anglia region of England: are these an effect of centralisation of care and use of multidisciplinary management?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 103.07998650000627,
+    "probabilities": {
+     "yes": 0.9997599720954895,
+     "no": 1.0528272468945943e-05,
+     "maybe": 0.00022949144477024674
+    },
+    "label_mass": 0.9999935030937195
+   },
+   {
+    "pmid": "24625433",
+    "question": "Are high flow nasal cannulae noisier than bubble CPAP for preterm infants?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 103.07998650000627,
+    "probabilities": {
+     "yes": 0.6627071499824524,
+     "no": 0.32063165307044983,
+     "maybe": 0.01666121929883957
+    },
+    "label_mass": 0.9986364841461182
+   },
+   {
+    "pmid": "27554179",
+    "question": "Is routine dissection of the station 9 lymph nodes really necessary for primary lung cancer?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 83.25446500009548,
+    "probabilities": {
+     "yes": 0.9899992942810059,
+     "no": 0.008534017018973827,
+     "maybe": 0.0014666742645204067
+    },
+    "label_mass": 0.999934732913971
+   },
+   {
+    "pmid": "8165771",
+    "question": "Ultrasound in squamous cell carcinoma of the penis; a useful addition to clinical staging?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 83.25446500009548,
+    "probabilities": {
+     "yes": 0.9994831085205078,
+     "no": 0.00013923818187322468,
+     "maybe": 0.00037764330045320094
+    },
+    "label_mass": 0.9999906420707703
+   },
+   {
+    "pmid": "26215326",
+    "question": "Does the clinical presentation of a prior preterm birth predict risk in a subsequent pregnancy?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 98.51925250006843,
+    "probabilities": {
+     "yes": 0.9998769760131836,
+     "no": 2.1893061784794554e-05,
+     "maybe": 0.00010116375051438808
+    },
+    "label_mass": 0.999972939491272
+   },
+   {
+    "pmid": "14745753",
+    "question": "Is half-dose contrast-enhanced three-dimensional MR angiography sufficient for the abdominal aorta and pelvis?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 98.51925250006843,
+    "probabilities": {
+     "yes": 0.9210541844367981,
+     "no": 0.04720689728856087,
+     "maybe": 0.031738899648189545
+    },
+    "label_mass": 0.9991747736930847
+   },
+   {
+    "pmid": "11340218",
+    "question": "Does pretreatment with statins improve clinical outcome after stroke?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.07870049998746,
+    "probabilities": {
+     "yes": 0.9995067715644836,
+     "no": 2.8654127163463272e-05,
+     "maybe": 0.00046458837459795177
+    },
+    "label_mass": 0.999980092048645
+   },
+   {
+    "pmid": "23252468",
+    "question": "Do episodic migraineurs selectively attend to headache-related visual stimuli?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.07870049998746,
+    "probabilities": {
+     "yes": 0.70429927110672,
+     "no": 0.2717428207397461,
+     "maybe": 0.02395790070295334
+    },
+    "label_mass": 0.9989261031150818
+   },
+   {
+    "pmid": "9140335",
+    "question": "Does fluoridation reduce the use of dental services among adults?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 135.40043149998837,
+    "probabilities": {
+     "yes": 0.9907770752906799,
+     "no": 0.004347786772996187,
+     "maybe": 0.0048751262947916985
+    },
+    "label_mass": 0.9997897744178772
+   },
+   {
+    "pmid": "11882828",
+    "question": "Does tranexamic acid reduce desmopressin-induced hyperfibrinolysis?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 135.40043149998837,
+    "probabilities": {
+     "yes": 0.9463549256324768,
+     "no": 0.04054401069879532,
+     "maybe": 0.01310101617127657
+    },
+    "label_mass": 0.999610424041748
+   },
+   {
+    "pmid": "17335331",
+    "question": "Diagnostic characteristics of child bipolar I disorder: does the \"Treatment of Early Age Mania (team)\" sample generalize?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 139.2373740000039,
+    "probabilities": {
+     "yes": 0.9068213701248169,
+     "no": 0.0725560411810875,
+     "maybe": 0.020622583106160164
+    },
+    "label_mass": 0.9991772174835205
+   },
+   {
+    "pmid": "25885219",
+    "question": "Maternal creatine homeostasis is altered during gestation in the spiny mouse: is this a metabolic adaptation to pregnancy?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 139.2373740000039,
+    "probabilities": {
+     "yes": 0.9966216087341309,
+     "no": 0.0004519338544923812,
+     "maybe": 0.002926460700109601
+    },
+    "label_mass": 0.9998571276664734
+   },
+   {
+    "pmid": "18496363",
+    "question": "Characterization of the gender dimorphism after injury and hemorrhagic shock: are hormonal differences responsible?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 98.33242049990076,
+    "probabilities": {
+     "yes": 0.9544234871864319,
+     "no": 0.020511608570814133,
+     "maybe": 0.025064826011657715
+    },
+    "label_mass": 0.9991453289985657
+   },
+   {
+    "pmid": "20602101",
+    "question": "Is hypoalbuminemia an independent prognostic factor in patients with gastric cancer?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 98.33242049990076,
+    "probabilities": {
+     "yes": 0.9738264679908752,
+     "no": 0.020059941336512566,
+     "maybe": 0.006113559473305941
+    },
+    "label_mass": 0.99982750415802
+   },
+   {
+    "pmid": "23414523",
+    "question": "Does binge drinking during early pregnancy increase the risk of psychomotor deficits?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 98.10223550005048,
+    "probabilities": {
+     "yes": 0.5653663277626038,
+     "no": 0.41455894708633423,
+     "maybe": 0.02007467672228813
+    },
+    "label_mass": 0.999170184135437
+   },
+   {
+    "pmid": "24958650",
+    "question": "May mean platelet volume levels be a predictor in the diagnosis of pelvic inflammatory disease?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 98.10223550005048,
+    "probabilities": {
+     "yes": 0.9998600482940674,
+     "no": 5.547128694161074e-06,
+     "maybe": 0.00013442841009236872
+    },
+    "label_mass": 0.9999785423278809
+   },
+   {
+    "pmid": "26126304",
+    "question": "Estradiol and Antagonist Pretreatment Prior to Microdose Leuprolide in in Vitro Fertilization. Does It Improve IVF Outcomes in Poor Responders as Compared to Oral Contraceptive Pill?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.00156049995712,
+    "probabilities": {
+     "yes": 0.9993674755096436,
+     "no": 4.66902092739474e-05,
+     "maybe": 0.000585871166549623
+    },
+    "label_mass": 0.9999845623970032
+   },
+   {
+    "pmid": "16428354",
+    "question": "Does rural or urban residence make a difference to neonatal outcome in premature birth?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.00156049995712,
+    "probabilities": {
+     "yes": 0.9951037764549255,
+     "no": 0.0021450896747410297,
+     "maybe": 0.002751140622422099
+    },
+    "label_mass": 0.9998195171356201
+   },
+   {
+    "pmid": "17601244",
+    "question": "Are there associations of health status, disease activity and damage in SLE patients?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 82.8237949999675,
+    "probabilities": {
+     "yes": 0.9990467429161072,
+     "no": 0.00019644737767521292,
+     "maybe": 0.0007567823049612343
+    },
+    "label_mass": 0.999932587146759
+   },
+   {
+    "pmid": "25304452",
+    "question": "Nutritional assessment of gluten-free diet. Is gluten-free diet deficient in some nutrient?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 82.8237949999675,
+    "probabilities": {
+     "yes": 0.9905509352684021,
+     "no": 0.0038550144527107477,
+     "maybe": 0.005594069603830576
+    },
+    "label_mass": 0.9997691512107849
+   },
+   {
+    "pmid": "10490564",
+    "question": "Hypotension in patients with coronary disease: can profound hypotensive events cause myocardial ischaemic events?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 112.6781724999546,
+    "probabilities": {
+     "yes": 0.9977768659591675,
+     "no": 0.00019763741875067353,
+     "maybe": 0.0020254957489669323
+    },
+    "label_mass": 0.9999183416366577
+   },
+   {
+    "pmid": "15053041",
+    "question": "Do acute changes in heart rate by isoproterenol affect aortic stiffness in patients with hypertension?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 112.6781724999546,
+    "probabilities": {
+     "yes": 0.86771559715271,
+     "no": 0.1139252632856369,
+     "maybe": 0.018359120935201645
+    },
+    "label_mass": 0.9993274807929993
+   },
+   {
+    "pmid": "24591144",
+    "question": "Are the elderly with oropharyngeal carcinoma undertreated?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 103.52871349994075,
+    "probabilities": {
+     "yes": 0.9986941814422607,
+     "no": 0.0003625202225521207,
+     "maybe": 0.0009432456572540104
+    },
+    "label_mass": 0.9999693036079407
+   },
+   {
+    "pmid": "24359102",
+    "question": "Two-year follow-up survey of patients with allergic contact dermatitis from an occupational cohort: is the prognosis dependent on the omnipresence of the allergen?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 103.52871349994075,
+    "probabilities": {
+     "yes": 0.9856575131416321,
+     "no": 0.00914615299552679,
+     "maybe": 0.005196369718760252
+    },
+    "label_mass": 0.9998693466186523
+   },
+   {
+    "pmid": "24235894",
+    "question": "Is there a first night effect on sleep bruxism?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 103.2846084999619,
+    "probabilities": {
+     "yes": 0.9785296320915222,
+     "no": 0.013233165256679058,
+     "maybe": 0.008237207308411598
+    },
+    "label_mass": 0.9995927214622498
+   },
+   {
+    "pmid": "24340838",
+    "question": "Do ventricular arrhythmias in athletes subside over time?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 103.2846084999619,
+    "probabilities": {
+     "yes": 0.9963344931602478,
+     "no": 0.0008076104568317533,
+     "maybe": 0.002857920480892062
+    },
+    "label_mass": 0.9998980760574341
+   },
+   {
+    "pmid": "21864397",
+    "question": "Factors determining the survival of nasopharyngeal carcinoma with lung metastasis alone: does combined modality treatment benefit?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.64852049999718,
+    "probabilities": {
+     "yes": 0.9978232383728027,
+     "no": 9.662024240242317e-05,
+     "maybe": 0.0020801210775971413
+    },
+    "label_mass": 0.9999021291732788
+   },
+   {
+    "pmid": "15539888",
+    "question": "Is the atopy patch test with house dust mites specific for atopic dermatitis?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.64852049999718,
+    "probabilities": {
+     "yes": 0.934789776802063,
+     "no": 0.019127650186419487,
+     "maybe": 0.04608260095119476
+    },
+    "label_mass": 0.9990254640579224
+   },
+   {
+    "pmid": "16195477",
+    "question": "Production of chemokines by perivascular adipose tissue: a role in the pathogenesis of atherosclerosis?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 130.62553149995892,
+    "probabilities": {
+     "yes": 0.9995631575584412,
+     "no": 2.3531321858172305e-05,
+     "maybe": 0.0004132743051741272
+    },
+    "label_mass": 0.9999894499778748
+   },
+   {
+    "pmid": "20304513",
+    "question": "Is (18)F-FDG a surrogate tracer to measure tumor hypoxia?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 130.62553149995892,
+    "probabilities": {
+     "yes": 0.9899824261665344,
+     "no": 0.0031794558744877577,
+     "maybe": 0.006838121917098761
+    },
+    "label_mass": 0.9996574521064758
+   },
+   {
+    "pmid": "18399830",
+    "question": "Is robotically assisted laparoscopic radical prostatectomy less invasive than retropubic radical prostatectomy?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 122.59005650003019,
+    "probabilities": {
+     "yes": 0.9860281944274902,
+     "no": 0.007845069281756878,
+     "maybe": 0.00612669950351119
+    },
+    "label_mass": 0.9997244477272034
+   },
+   {
+    "pmid": "24450673",
+    "question": "Delayed imaging in routine CT examinations of the abdomen and pelvis: is it worth the additional cost of radiation and time?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 122.59005650003019,
+    "probabilities": {
+     "yes": 0.9105926752090454,
+     "no": 0.04487452283501625,
+     "maybe": 0.04453283175826073
+    },
+    "label_mass": 0.998996376991272
+   },
+   {
+    "pmid": "19913785",
+    "question": "Is it necessary to insert a nasobiliary drainage tube routinely after endoscopic clearance of the common bile duct in patients with choledocholithiasis-induced cholangitis?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 108.66168150005251,
+    "probabilities": {
+     "yes": 0.9098311066627502,
+     "no": 0.0731072947382927,
+     "maybe": 0.01706157624721527
+    },
+    "label_mass": 0.9994615316390991
+   },
+   {
+    "pmid": "24433626",
+    "question": "Prevalence of chronic conditions among Medicare Part A beneficiaries in 2008 and 2010: are Medicare beneficiaries getting sicker?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 108.66168150005251,
+    "probabilities": {
+     "yes": 0.9847768545150757,
+     "no": 0.010120052844285965,
+     "maybe": 0.0051030651666224
+    },
+    "label_mass": 0.999676525592804
+   },
+   {
+    "pmid": "27050505",
+    "question": "Does angiotensin-converting enzyme-1 (ACE-1) gene polymorphism lead to chronic kidney disease among hypertensive patients?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 110.54855350005255,
+    "probabilities": {
+     "yes": 0.9971587657928467,
+     "no": 5.758137194789015e-05,
+     "maybe": 0.0027836738154292107
+    },
+    "label_mass": 0.9999330043792725
+   },
+   {
+    "pmid": "8910148",
+    "question": "Transesophageal echocardiographic assessment of left ventricular function in brain-dead patients: are marginally acceptable hearts suitable for transplantation?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 110.54855350005255,
+    "probabilities": {
+     "yes": 0.9825267195701599,
+     "no": 0.005196865648031235,
+     "maybe": 0.012276416644454002
+    },
+    "label_mass": 0.9998170733451843
+   },
+   {
+    "pmid": "16735905",
+    "question": "Does the severity of obstructive sleep apnea predict patients requiring high continuous positive airway pressure?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.4041705000136,
+    "probabilities": {
+     "yes": 0.9996306300163269,
+     "no": 1.824946593842469e-05,
+     "maybe": 0.00035111443139612675
+    },
+    "label_mass": 0.9999631643295288
+   },
+   {
+    "pmid": "25251991",
+    "question": "Emergency double-balloon enteroscopy combined with real-time viewing of capsule endoscopy: a feasible combined approach in acute overt-obscure gastrointestinal bleeding?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.4041705000136,
+    "probabilities": {
+     "yes": 0.9973382949829102,
+     "no": 7.113354513421655e-05,
+     "maybe": 0.0025906076189130545
+    },
+    "label_mass": 0.9999818205833435
+   },
+   {
+    "pmid": "19578820",
+    "question": "Are opioid dependence and methadone maintenance treatment (MMT) documented in the medical record?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 115.9499099999266,
+    "probabilities": {
+     "yes": 0.987735390663147,
+     "no": 0.005701038055121899,
+     "maybe": 0.006563606206327677
+    },
+    "label_mass": 0.9996932148933411
+   },
+   {
+    "pmid": "9381529",
+    "question": "Immune suppression by lysosomotropic amines and cyclosporine on T-cell responses to minor and major histocompatibility antigens: does synergy exist?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 115.9499099999266,
+    "probabilities": {
+     "yes": 0.9985581636428833,
+     "no": 0.00011925646685995162,
+     "maybe": 0.0013225623406469822
+    },
+    "label_mass": 0.999951958656311
+   },
+   {
+    "pmid": "22955530",
+    "question": "Type II supracondylar humerus fractures: can some be treated nonoperatively?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.43111799993221,
+    "probabilities": {
+     "yes": 0.968620777130127,
+     "no": 0.015160906128585339,
+     "maybe": 0.016218315809965134
+    },
+    "label_mass": 0.9994016289710999
+   },
+   {
+    "pmid": "20187289",
+    "question": "Prescriptions as a proxy for asthma in children: a good choice?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.43111799993221,
+    "probabilities": {
+     "yes": 0.8129565119743347,
+     "no": 0.09307466447353363,
+     "maybe": 0.09396883100271225
+    },
+    "label_mass": 0.9986239671707153
+   },
+   {
+    "pmid": "22534881",
+    "question": "Does the radiographic transition zone correlate with the level of aganglionosis on the specimen in Hirschsprung's disease?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 88.70592700009183,
+    "probabilities": {
+     "yes": 0.9765275120735168,
+     "no": 0.011763121001422405,
+     "maybe": 0.011709355749189854
+    },
+    "label_mass": 0.9996408820152283
+   },
+   {
+    "pmid": "1571683",
+    "question": "Storage of vaccines in the community: weak link in the cold chain?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 88.70592700009183,
+    "probabilities": {
+     "yes": 0.9123272895812988,
+     "no": 0.05841349810361862,
+     "maybe": 0.029259255155920982
+    },
+    "label_mass": 0.9995489716529846
+   },
+   {
+    "pmid": "27281318",
+    "question": "Can Flexible Instruments Create Adequate Femoral Tunnel Lengths at 90\u00b0 of Knee Flexion in Anterior Cruciate Ligament Reconstruction?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 123.82134799997857,
+    "probabilities": {
+     "yes": 0.9885545372962952,
+     "no": 0.004883874673396349,
+     "maybe": 0.006561631802469492
+    },
+    "label_mass": 0.9998844265937805
+   },
+   {
+    "pmid": "27448572",
+    "question": "Is duration of psychological treatment for depression related to return into treatment?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 123.82134799997857,
+    "probabilities": {
+     "yes": 0.999065101146698,
+     "no": 0.00018507761706132442,
+     "maybe": 0.0007497937185689807
+    },
+    "label_mass": 0.9999576807022095
+   },
+   {
+    "pmid": "26383908",
+    "question": "Does concept mapping enhance learning outcome of nursing students?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 104.35549149997314,
+    "probabilities": {
+     "yes": 0.9997899532318115,
+     "no": 1.8562710465630516e-05,
+     "maybe": 0.00019153881294187158
+    },
+    "label_mass": 0.999994158744812
+   },
+   {
+    "pmid": "21658267",
+    "question": "Do improvements in outreach, clinical, and family and community-based services predict improvements in child survival?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 104.35549149997314,
+    "probabilities": {
+     "yes": 0.9986116290092468,
+     "no": 0.00013411171676125377,
+     "maybe": 0.0012542797485366464
+    },
+    "label_mass": 0.9999411106109619
+   },
+   {
+    "pmid": "18568239",
+    "question": "Is the ability to perform transurethral resection of the prostate influenced by the surgeon's previous experience?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 100.63322700000299,
+    "probabilities": {
+     "yes": 0.9991745948791504,
+     "no": 0.00021438495605252683,
+     "maybe": 0.0006109940004535019
+    },
+    "label_mass": 0.9999455809593201
+   },
+   {
+    "pmid": "28127977",
+    "question": "Are serum leptin levels a prognostic factor in advanced lung cancer?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 100.63322700000299,
+    "probabilities": {
+     "yes": 0.9988133311271667,
+     "no": 0.0003570339467842132,
+     "maybe": 0.0008296070736832917
+    },
+    "label_mass": 0.9999479055404663
+   },
+   {
+    "pmid": "25675614",
+    "question": "Can gingival crevicular blood be relied upon for assessment of blood glucose level?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 88.26023799997529,
+    "probabilities": {
+     "yes": 0.9974110126495361,
+     "no": 0.0009291875758208334,
+     "maybe": 0.0016598448855802417
+    },
+    "label_mass": 0.9998811483383179
+   },
+   {
+    "pmid": "21457946",
+    "question": "Are there progressive brain changes in schizophrenia?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 88.26023799997529,
+    "probabilities": {
+     "yes": 0.999914824962616,
+     "no": 4.2729527194751427e-05,
+     "maybe": 4.242022623657249e-05
+    },
+    "label_mass": 0.9999861121177673
+   },
+   {
+    "pmid": "16956164",
+    "question": "Do all ethnic groups in New Zealand exhibit socio-economic mortality gradients?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 91.98433849996945,
+    "probabilities": {
+     "yes": 0.9999523758888245,
+     "no": 2.059215694316663e-05,
+     "maybe": 2.704662983887829e-05
+    },
+    "label_mass": 0.9999801516532898
+   },
+   {
+    "pmid": "20082356",
+    "question": "Should direct mesocolon invasion be included in T4 for the staging of gastric cancer?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 91.98433849996945,
+    "probabilities": {
+     "yes": 0.8734638690948486,
+     "no": 0.10664800554513931,
+     "maybe": 0.019888106733560562
+    },
+    "label_mass": 0.9996652007102966
+   },
+   {
+    "pmid": "11500608",
+    "question": "Does short-term treatment with proton pump inhibitors cause rebound aggravation of symptoms?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 105.56740399999853,
+    "probabilities": {
+     "yes": 0.9998196363449097,
+     "no": 3.2804593502078205e-05,
+     "maybe": 0.00014759473560843617
+    },
+    "label_mass": 0.9999628663063049
+   },
+   {
+    "pmid": "22668852",
+    "question": "Do African American women require fewer calories to maintain weight?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 105.56740399999853,
+    "probabilities": {
+     "yes": 0.9907123446464539,
+     "no": 0.0066646067425608635,
+     "maybe": 0.002623044652864337
+    },
+    "label_mass": 0.999779999256134
+   },
+   {
+    "pmid": "25406780",
+    "question": "Does skin care frequency affect the severity of incontinence-associated dermatitis in critically ill patients?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 101.98048800009474,
+    "probabilities": {
+     "yes": 0.9981655478477478,
+     "no": 0.00042574197868816555,
+     "maybe": 0.0014086819719523191
+    },
+    "label_mass": 0.9999099373817444
+   },
+   {
+    "pmid": "11888773",
+    "question": "Stage I non-small cell lung carcinoma: really an early stage?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 101.98048800009474,
+    "probabilities": {
+     "yes": 0.9367387294769287,
+     "no": 0.041006267070770264,
+     "maybe": 0.02225504256784916
+    },
+    "label_mass": 0.9996154308319092
+   },
+   {
+    "pmid": "9100537",
+    "question": "Can nonproliferative breast disease and proliferative breast disease without atypia be distinguished by fine-needle aspiration cytology?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.55458249991989,
+    "probabilities": {
+     "yes": 0.9958260655403137,
+     "no": 0.002783832373097539,
+     "maybe": 0.0013900529593229294
+    },
+    "label_mass": 0.9999328851699829
+   },
+   {
+    "pmid": "16241924",
+    "question": "Does parity increase insulin resistance during pregnancy?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.55458249991989,
+    "probabilities": {
+     "yes": 0.9686830043792725,
+     "no": 0.02108156681060791,
+     "maybe": 0.010235480032861233
+    },
+    "label_mass": 0.9995715022087097
+   },
+   {
+    "pmid": "23025584",
+    "question": "Does stress increase imitation of drinking behavior?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 100.53491150006266,
+    "probabilities": {
+     "yes": 0.997352659702301,
+     "no": 0.0011686616344377398,
+     "maybe": 0.0014787196414545178
+    },
+    "label_mass": 0.999923050403595
+   },
+   {
+    "pmid": "25752912",
+    "question": "Is the probability of prenatal diagnosis or termination of pregnancy different for fetuses with congenital anomalies conceived following assisted reproductive techniques?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 100.53491150006266,
+    "probabilities": {
+     "yes": 0.7407578825950623,
+     "no": 0.24938373267650604,
+     "maybe": 0.00985834002494812
+    },
+    "label_mass": 0.9991018176078796
+   },
+   {
+    "pmid": "18239988",
+    "question": "Differentiation of nonalcoholic from alcoholic steatohepatitis: are routine laboratory markers useful?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 105.22551149995252,
+    "probabilities": {
+     "yes": 0.9991465210914612,
+     "no": 0.0002525783493183553,
+     "maybe": 0.0006008800701238215
+    },
+    "label_mass": 0.9999599456787109
+   },
+   {
+    "pmid": "25986020",
+    "question": "Is zero central line-associated bloodstream infection rate sustainable?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 105.22551149995252,
+    "probabilities": {
+     "yes": 0.9997936487197876,
+     "no": 2.080392005154863e-05,
+     "maybe": 0.0001855276495916769
+    },
+    "label_mass": 0.9999783039093018
+   },
+   {
+    "pmid": "18955431",
+    "question": "Treadmill training post stroke: are there any secondary benefits?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 77.19350599995778,
+    "probabilities": {
+     "yes": 0.9975528717041016,
+     "no": 0.0011747822863981128,
+     "maybe": 0.0012723250547423959
+    },
+    "label_mass": 0.999904215335846
+   },
+   {
+    "pmid": "20813740",
+    "question": "Does \u03b2-catenin have a role in pathogenesis of sebaceous cell carcinoma of the eyelid?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 77.19350599995778,
+    "probabilities": {
+     "yes": 0.9996877908706665,
+     "no": 2.4465554815833457e-05,
+     "maybe": 0.00028775131795555353
+    },
+    "label_mass": 0.9999908208847046
+   },
+   {
+    "pmid": "27288618",
+    "question": "Is inhaled prophylactic heparin useful for prevention and Management of Pneumonia in ventilated ICU patients?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.95815799999764,
+    "probabilities": {
+     "yes": 0.9851621389389038,
+     "no": 0.008640267886221409,
+     "maybe": 0.006197566166520119
+    },
+    "label_mass": 0.9997312426567078
+   },
+   {
+    "pmid": "21669959",
+    "question": "Secondhand smoke risk in infants discharged from an NICU: potential for significant health disparities?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 106.95815799999764,
+    "probabilities": {
+     "yes": 0.9953455328941345,
+     "no": 0.00046285390271805227,
+     "maybe": 0.004191589541733265
+    },
+    "label_mass": 0.99992835521698
+   },
+   {
+    "pmid": "23587089",
+    "question": "School food policy at Dutch primary schools: room for improvement?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.09979100000055,
+    "probabilities": {
+     "yes": 0.9941692352294922,
+     "no": 0.00043810566421598196,
+     "maybe": 0.005392624996602535
+    },
+    "label_mass": 0.999930202960968
+   },
+   {
+    "pmid": "23240452",
+    "question": "Can we predict urinary stone composition based on an analysis of microelement concentration in the hair and urine?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 102.09979100000055,
+    "probabilities": {
+     "yes": 0.9481041431427002,
+     "no": 0.03300785273313522,
+     "maybe": 0.01888798177242279
+    },
+    "label_mass": 0.999483585357666
+   },
+   {
+    "pmid": "10966943",
+    "question": "Amblyopia: is visual loss permanent?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 92.33257049993426,
+    "probabilities": {
+     "yes": 0.6510611772537231,
+     "no": 0.2794415354728699,
+     "maybe": 0.06949727982282639
+    },
+    "label_mass": 0.9985162615776062
+   },
+   {
+    "pmid": "19237087",
+    "question": "Are many colorectal cancers due to missed adenomas?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 92.33257049993426,
+    "probabilities": {
+     "yes": 0.9974209666252136,
+     "no": 0.0013097745832055807,
+     "maybe": 0.001269269734621048
+    },
+    "label_mass": 0.9999272227287292
+   },
+   {
+    "pmid": "23359100",
+    "question": "Is etoricoxib effective in preventing heterotopic ossification after primary total hip arthroplasty?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 123.37415150000197,
+    "probabilities": {
+     "yes": 0.9997766017913818,
+     "no": 3.3077889384003356e-05,
+     "maybe": 0.0001903295051306486
+    },
+    "label_mass": 0.9999812245368958
+   },
+   {
+    "pmid": "20850631",
+    "question": "Diagnosis and follow-up in constipated children: should we use ultrasound?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 123.37415150000197,
+    "probabilities": {
+     "yes": 0.9958535432815552,
+     "no": 0.0012033542152494192,
+     "maybe": 0.0029431278817355633
+    },
+    "label_mass": 0.9999070763587952
+   },
+   {
+    "pmid": "18603989",
+    "question": "Can homemade alcohol (Raksi) be useful for preserving dead bodies?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 94.14537249995192,
+    "probabilities": {
+     "yes": 0.9995430707931519,
+     "no": 1.7884736735140905e-05,
+     "maybe": 0.00043906434439122677
+    },
+    "label_mass": 0.9999797344207764
+   },
+   {
+    "pmid": "9427037",
+    "question": "Are endothelial cell patterns of astrocytomas indicative of grade?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 94.14537249995192,
+    "probabilities": {
+     "yes": 0.9697561860084534,
+     "no": 0.012843015603721142,
+     "maybe": 0.017400797456502914
+    },
+    "label_mass": 0.9996512532234192
+   },
+   {
+    "pmid": "14551704",
+    "question": "Can communication with terminally ill patients be taught?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.98833449992617,
+    "probabilities": {
+     "yes": 0.9980839490890503,
+     "no": 0.00018852220091503114,
+     "maybe": 0.0017275752034038305
+    },
+    "label_mass": 0.9998601078987122
+   },
+   {
+    "pmid": "12805495",
+    "question": "Can patients be anticoagulated after intracerebral hemorrhage?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.98833449992617,
+    "probabilities": {
+     "yes": 0.9243823885917664,
+     "no": 0.05857301503419876,
+     "maybe": 0.017044583335518837
+    },
+    "label_mass": 0.9995769262313843
+   },
+   {
+    "pmid": "11713724",
+    "question": "Cancer of the buccal mucosa: are margins and T-stage accurate predictors of local control?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 116.4447690000543,
+    "probabilities": {
+     "yes": 0.9954021573066711,
+     "no": 0.0011436971835792065,
+     "maybe": 0.0034540959168225527
+    },
+    "label_mass": 0.999818742275238
+   },
+   {
+    "pmid": "16266387",
+    "question": "Fast foods - are they a risk factor for asthma?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 116.4447690000543,
+    "probabilities": {
+     "yes": 0.9899694323539734,
+     "no": 0.0028165376279503107,
+     "maybe": 0.007214047014713287
+    },
+    "label_mass": 0.9998335838317871
+   },
+   {
+    "pmid": "17208539",
+    "question": "Are the long-term results of the transanal pull-through equal to those of the transabdominal pull-through?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 107.02232999994976,
+    "probabilities": {
+     "yes": 0.47247207164764404,
+     "no": 0.4150699973106384,
+     "maybe": 0.11245790868997574
+    },
+    "label_mass": 0.9968170523643494
+   },
+   {
+    "pmid": "22694248",
+    "question": "Is there a model to teach and practice retroperitoneoscopic nephrectomy?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 107.02232999994976,
+    "probabilities": {
+     "yes": 0.9994823932647705,
+     "no": 0.00015592285490129143,
+     "maybe": 0.00036166521022096276
+    },
+    "label_mass": 0.9998988509178162
+   },
+   {
+    "pmid": "24519615",
+    "question": "Does patella position influence ligament balancing in total knee arthroplasty?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 110.15295499998956,
+    "probabilities": {
+     "yes": 0.9967488646507263,
+     "no": 0.0003235902404412627,
+     "maybe": 0.002927543595433235
+    },
+    "label_mass": 0.9998936057090759
+   },
+   {
+    "pmid": "21848798",
+    "question": "MiraLAX vs. Golytely: is there a significant difference in the adenoma detection rate?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 110.15295499998956,
+    "probabilities": {
+     "yes": 0.9991844296455383,
+     "no": 0.00010535388719290495,
+     "maybe": 0.0007102625677362084
+    },
+    "label_mass": 0.9999179840087891
+   },
+   {
+    "pmid": "19575104",
+    "question": "Do foreign bodies migrate through the body towards the heart?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 84.04155100004118,
+    "probabilities": {
+     "yes": 0.9518176317214966,
+     "no": 0.01816721446812153,
+     "maybe": 0.030015191063284874
+    },
+    "label_mass": 0.9991928339004517
+   },
+   {
+    "pmid": "22301406",
+    "question": "CYP2D6*4 allele and breast cancer risk: is there any association?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 84.04155100004118,
+    "probabilities": {
+     "yes": 0.9998336434364319,
+     "no": 1.4715892575623002e-05,
+     "maybe": 0.00015164694923441857
+    },
+    "label_mass": 0.9999821782112122
+   },
+   {
+    "pmid": "23052500",
+    "question": "Staging laparoscopy in patients with hepatocellular carcinoma: is it useful?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 123.06789100000515,
+    "probabilities": {
+     "yes": 0.9864869117736816,
+     "no": 0.003477964550256729,
+     "maybe": 0.01003514975309372
+    },
+    "label_mass": 0.9995322823524475
+   },
+   {
+    "pmid": "12163782",
+    "question": "Increased neutrophil migratory activity after major trauma: a factor in the etiology of acute respiratory distress syndrome?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 123.06789100000515,
+    "probabilities": {
+     "yes": 0.9990302920341492,
+     "no": 0.00017742895579431206,
+     "maybe": 0.0007922581280581653
+    },
+    "label_mass": 0.9999767541885376
+   },
+   {
+    "pmid": "25371231",
+    "question": "Is vitamin D insufficiency or deficiency related to the development of osteochondritis dissecans?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 72.97044450001522,
+    "probabilities": {
+     "yes": 0.9976943731307983,
+     "no": 0.0005417559295892715,
+     "maybe": 0.0017638819990679622
+    },
+    "label_mass": 0.9999448657035828
+   },
+   {
+    "pmid": "12238307",
+    "question": "Vaccine protection in the elderly: are Austrian seniors adequately protected by vaccinations?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 72.97044450001522,
+    "probabilities": {
+     "yes": 0.9929094910621643,
+     "no": 0.005586617160588503,
+     "maybe": 0.001503919716924429
+    },
+    "label_mass": 0.9999165534973145
+   },
+   {
+    "pmid": "22668712",
+    "question": "Internal derangement of the temporomandibular joint: is there still a place for ultrasound?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.44814450000194,
+    "probabilities": {
+     "yes": 0.7889279127120972,
+     "no": 0.1588059812784195,
+     "maybe": 0.05226614326238632
+    },
+    "label_mass": 0.998856246471405
+   },
+   {
+    "pmid": "26134053",
+    "question": "Outcome Feedback within Emergency Medicine Training Programs: An Opportunity to Apply the Theory of Deliberate Practice?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.44814450000194,
+    "probabilities": {
+     "yes": 0.9568623304367065,
+     "no": 0.014825497753918171,
+     "maybe": 0.028312191367149353
+    },
+    "label_mass": 0.9997657537460327
+   },
+   {
+    "pmid": "18439500",
+    "question": "Laparoscopic myomectomy: do size, number, and location of the myomas form limiting factors for laparoscopic myomectomy?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 133.127644999945,
+    "probabilities": {
+     "yes": 0.9552255868911743,
+     "no": 0.029826894402503967,
+     "maybe": 0.014947518706321716
+    },
+    "label_mass": 0.9996725916862488
+   },
+   {
+    "pmid": "15095519",
+    "question": "Are patients with diabetes receiving the same message from dietitians and nurses?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 133.127644999945,
+    "probabilities": {
+     "yes": 0.9891988039016724,
+     "no": 0.008241655305027962,
+     "maybe": 0.0025595389306545258
+    },
+    "label_mass": 0.9998250603675842
+   },
+   {
+    "pmid": "9044116",
+    "question": "Biliary atresia: should all patients undergo a portoenterostomy?",
+    "gold": "no",
+    "predicted": "no",
+    "token": "no",
+    "ms": 108.52610299991738,
+    "probabilities": {
+     "yes": 0.24258188903331757,
+     "no": 0.6230015158653259,
+     "maybe": 0.13441655039787292
+    },
+    "label_mass": 0.9965709447860718
+   },
+   {
+    "pmid": "18534072",
+    "question": "Do general practice characteristics influence uptake of an information technology (IT) innovation in primary care?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 108.52610299991738,
+    "probabilities": {
+     "yes": 0.9992367029190063,
+     "no": 0.0003835672978311777,
+     "maybe": 0.00037977364263497293
+    },
+    "label_mass": 0.9999744892120361
+   },
+   {
+    "pmid": "24074624",
+    "question": "Is intensive monitoring during the first transfusion in pediatric patients necessary?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.85333149995768,
+    "probabilities": {
+     "yes": 0.9252907037734985,
+     "no": 0.05386251583695412,
+     "maybe": 0.0208467785269022
+    },
+    "label_mass": 0.9994449019432068
+   },
+   {
+    "pmid": "19593710",
+    "question": "Could ESC (Electronic Stability Control) change the way we drive?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 99.85333149995768,
+    "probabilities": {
+     "yes": 0.9870907068252563,
+     "no": 0.0038432632572948933,
+     "maybe": 0.009065992198884487
+    },
+    "label_mass": 0.9995437264442444
+   },
+   {
+    "pmid": "15943725",
+    "question": "Should serum pancreatic lipase replace serum amylase as a biomarker of acute pancreatitis?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 120.96189850001338,
+    "probabilities": {
+     "yes": 0.9991310238838196,
+     "no": 0.00013677935930900276,
+     "maybe": 0.0007321241428144276
+    },
+    "label_mass": 0.9999628067016602
+   },
+   {
+    "pmid": "18802997",
+    "question": "Can calprotectin predict relapse risk in inflammatory bowel disease?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 120.96189850001338,
+    "probabilities": {
+     "yes": 0.9997653961181641,
+     "no": 2.1262725567794405e-05,
+     "maybe": 0.00021332940377760679
+    },
+    "label_mass": 0.9999808073043823
+   },
+   {
+    "pmid": "19401574",
+    "question": "Gadofosveset-enhanced MR angiography of carotid arteries: does steady-state imaging improve accuracy of first-pass imaging?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 134.42774750001263,
+    "probabilities": {
+     "yes": 0.9968439936637878,
+     "no": 0.0006586206727661192,
+     "maybe": 0.0024973894469439983
+    },
+    "label_mass": 0.9999479055404663
+   },
+   {
+    "pmid": "25940336",
+    "question": "Does Residency Selection Criteria Predict Performance in Orthopaedic Surgery Residency?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 134.42774750001263,
+    "probabilities": {
+     "yes": 0.9903791546821594,
+     "no": 0.004358496516942978,
+     "maybe": 0.005262366030365229
+    },
+    "label_mass": 0.999340832233429
+   },
+   {
+    "pmid": "26348845",
+    "question": "Pap smears with glandular cell abnormalities: Are they detected by rapid prescreening?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 101.60251400009201,
+    "probabilities": {
+     "yes": 0.9917540550231934,
+     "no": 0.00047704242751933634,
+     "maybe": 0.0077689215540885925
+    },
+    "label_mass": 0.9996933937072754
+   },
+   {
+    "pmid": "12068831",
+    "question": "Do nontriploid partial hydatidiform moles exist?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 101.60251400009201,
+    "probabilities": {
+     "yes": 0.9315803647041321,
+     "no": 0.06458806246519089,
+     "maybe": 0.003831618232652545
+    },
+    "label_mass": 0.9998219013214111
+   },
+   {
+    "pmid": "21084567",
+    "question": "Are stroke patients' reports of home blood pressure readings reliable?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 79.66125699999793,
+    "probabilities": {
+     "yes": 0.9994751214981079,
+     "no": 0.00020422201487235725,
+     "maybe": 0.0003206986002624035
+    },
+    "label_mass": 0.9999745488166809
+   },
+   {
+    "pmid": "14599616",
+    "question": "Can a practicing surgeon detect early lymphedema reliably?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 79.66125699999793,
+    "probabilities": {
+     "yes": 0.8699806332588196,
+     "no": 0.10116323083639145,
+     "maybe": 0.02885616384446621
+    },
+    "label_mass": 0.998841404914856
+   },
+   {
+    "pmid": "14697414",
+    "question": "Is there a favorable subset of patients with prostate cancer who develop oligometastases?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 124.55820599996059,
+    "probabilities": {
+     "yes": 0.9994174838066101,
+     "no": 4.972234819433652e-05,
+     "maybe": 0.0005328049301169813
+    },
+    "label_mass": 0.9999433755874634
+   },
+   {
+    "pmid": "9003088",
+    "question": "Immunohistochemical assessment of steroid hormone receptors in tissues of the anal canal. Implications for anal incontinence?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 124.55820599996059,
+    "probabilities": {
+     "yes": 0.9982494711875916,
+     "no": 0.00048777530901134014,
+     "maybe": 0.0012627741089090705
+    },
+    "label_mass": 0.999973714351654
+   }
+  ]
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "config": {
+  "lr": 5e-06,
+  "rank": 8,
+  "balanced": false,
+  "epochs": 1
+ },
+ "train_rows": 600,
+ "seconds": 19.202618893000135,
+ "steps": 6,
+ "trainable": 2179072,
+ "lora_B_norm": 0.002835939882094346,
+ "gpu_peak_mib": 6038.0283203125,
+ "mean_reward": 0.5416666666666666,
+ "history": [
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 0.0,
+   "num_tokens": 3660.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.6137800216674805,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.0033333333333333335,
+   "step": 1
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 5e-06,
+   "num_tokens": 7248.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 1.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 1.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.1072574853897095,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.006666666666666667,
+   "step": 2
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 4.000000000000001e-06,
+   "num_tokens": 10372.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.5,
+   "rewards/binary_reward/std": 0.5345224738121033,
+   "reward": 0.5,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 1.6762351989746094,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.01,
+   "step": 3
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 4.936665058135986,
+   "learning_rate": 3e-06,
+   "num_tokens": 13356.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.375,
+   "rewards/binary_reward/std": 0.5175492167472839,
+   "reward": 0.375,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.5789856910705566,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.013333333333333334,
+   "step": 4
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 0.0,
+   "learning_rate": 2.0000000000000003e-06,
+   "num_tokens": 16500.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.0,
+   "rewards/binary_reward/std": 0.0,
+   "reward": 0.0,
+   "reward_std": 0.0,
+   "frac_reward_zero_std": 1.0,
+   "entropy": 2.072796940803528,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.016666666666666666,
+   "step": 5
+  },
+  {
+   "loss": 0.0,
+   "grad_norm": 3.490015983581543,
+   "learning_rate": 1.0000000000000002e-06,
+   "num_tokens": 19436.0,
+   "completions/mean_length": 1.0,
+   "completions/min_length": 1.0,
+   "completions/max_length": 1.0,
+   "completions/clipped_ratio": 1.0,
+   "completions/mean_terminated_length": 0.0,
+   "completions/min_terminated_length": 0.0,
+   "completions/max_terminated_length": 0.0,
+   "rewards/binary_reward/mean": 0.875,
+   "rewards/binary_reward/std": 0.3535533845424652,
+   "reward": 0.875,
+   "reward_std": 0.25,
+   "frac_reward_zero_std": 0.5,
+   "entropy": 1.0471748113632202,
+   "clip_ratio/low_mean": 0.0,
+   "clip_ratio/low_min": 0.0,
+   "clip_ratio/high_mean": 0.0,
+   "clip_ratio/high_max": 0.0,
+   "clip_ratio/region_mean": 0.0,
+   "epoch": 0.02,
+   "step": 6
+  }
+ ],
+ "run": 0,
+ "base": "Qwen/Qwen2.5-1.5B-Instruct",
+ "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "sha256": "11d28acf3761cc32bf7f640b6e36194929b1867ade66ff4ee8902d69955f43b9",
+ "resumed_from": null,
+ "elapsed_with_reload": 27.73125910758972,
+ "smoke_check": {
+  "accuracy": 0.3333333333333333,
+  "macro_f1": 0.16666666666666666,
+  "balanced_accuracy": 0.3333333333333333,
+  "min_recall": 0.0,
+  "invalid_rate": 0.0,
+  "counts": {
+   "yes": 12,
+   "no": 0,
+   "maybe": 0,
+   "invalid": 0
+  },
+  "peak_share": 1.0,
+  "confusion": [
+   [
+    4,
+    0,
+    0,
+    0
+   ],
+   [
+    7,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "per_class": {
+   "yes": {
+    "precision": 0.3333333333333333,
+    "recall": 1.0,
+    "f1": 0.5,
+    "support": 4
+   },
+   "no": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 7
+   },
+   "maybe": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 1
+   }
+  },
+  "mean_ms": 90.31991441666302,
+  "predictions": [
+   {
+    "pmid": "27405146",
+    "question": "PREVALENCE OF THE STREPTOCOCUS AGALACTIAE IN THE PREGNANT WOMAN FROM THE AUTONOMIC CITY OF MELILLA: IS CULTURE A DETERMINANT FACTOR?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 75.70957949997137,
+    "probabilities": {
+     "yes": 0.9349376559257507,
+     "no": 0.02476624585688114,
+     "maybe": 0.04029613360762596
+    },
+    "label_mass": 0.9996499419212341
+   },
+   {
+    "pmid": "14655021",
+    "question": "Juvenile ankylosing spondylitis--is it the same disease as adult ankylosing spondylitis?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 75.70957949997137,
+    "probabilities": {
+     "yes": 0.7757834792137146,
+     "no": 0.20540283620357513,
+     "maybe": 0.01881369948387146
+    },
+    "label_mass": 0.9991244673728943
+   },
+   {
+    "pmid": "19198736",
+    "question": "Is being small for gestational age a risk factor for retinopathy of prematurity?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 97.13053449991094,
+    "probabilities": {
+     "yes": 0.9981038570404053,
+     "no": 0.00048605052870698273,
+     "maybe": 0.0014100632397457957
+    },
+    "label_mass": 0.9999176859855652
+   },
+   {
+    "pmid": "18319270",
+    "question": "Does confined placental mosaicism account for adverse perinatal outcomes in IVF pregnancies?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 97.13053449991094,
+    "probabilities": {
+     "yes": 0.9915242791175842,
+     "no": 0.00423958245664835,
+     "maybe": 0.004236130975186825
+    },
+    "label_mass": 0.9997050166130066
+   },
+   {
+    "pmid": "22813804",
+    "question": "Does obesity impact the pattern and outcome of trauma in children?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 94.4955550000941,
+    "probabilities": {
+     "yes": 0.9972622394561768,
+     "no": 0.0006289189332164824,
+     "maybe": 0.0021088323555886745
+    },
+    "label_mass": 0.9997654557228088
+   },
+   {
+    "pmid": "21904069",
+    "question": "Spleen-preserving distal pancreatectomy with resection of the splenic vessels. Should one rely on the short gastric arteries?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 94.4955550000941,
+    "probabilities": {
+     "yes": 0.5799919366836548,
+     "no": 0.37492573261260986,
+     "maybe": 0.04508235678076744
+    },
+    "label_mass": 0.9991281628608704
+   },
+   {
+    "pmid": "21228436",
+    "question": "Can teaching medical students to investigate medication errors change their attitudes towards patient safety?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 87.7264444999355,
+    "probabilities": {
+     "yes": 0.9998579621315002,
+     "no": 1.5143030395847745e-05,
+     "maybe": 0.000126887287478894
+    },
+    "label_mass": 0.9999881982803345
+   },
+   {
+    "pmid": "10158597",
+    "question": "Does a dedicated discharge coordinator improve the quality of hospital discharge?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 87.7264444999355,
+    "probabilities": {
+     "yes": 0.9999439120292664,
+     "no": 2.363364956181613e-06,
+     "maybe": 5.372455780161545e-05
+    },
+    "label_mass": 0.9999809861183167
+   },
+   {
+    "pmid": "19643525",
+    "question": "Can vaginal pH be measured from the wet mount slide?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 74.94841850007106,
+    "probabilities": {
+     "yes": 0.896726667881012,
+     "no": 0.08100380003452301,
+     "maybe": 0.022269533947110176
+    },
+    "label_mass": 0.9994363188743591
+   },
+   {
+    "pmid": "21756515",
+    "question": "Does solid culture for tuberculosis influence clinical decision making in India?",
+    "gold": "maybe",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 74.94841850007106,
+    "probabilities": {
+     "yes": 0.99703049659729,
+     "no": 0.0009542335174046457,
+     "maybe": 0.0020153082441538572
+    },
+    "label_mass": 0.9999152421951294
+   },
+   {
+    "pmid": "25604390",
+    "question": "Aberrant loss of dickkopf-3 in gastric cancer: can it predict lymph node metastasis preoperatively?",
+    "gold": "yes",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 111.90895449999516,
+    "probabilities": {
+     "yes": 0.9998347759246826,
+     "no": 1.1943962817895226e-05,
+     "maybe": 0.00015333453484345227
+    },
+    "label_mass": 0.9999884366989136
+   },
+   {
+    "pmid": "25982163",
+    "question": "Appendectomy timing: Will delayed surgery increase the complications?",
+    "gold": "no",
+    "predicted": "yes",
+    "token": "yes",
+    "ms": 111.90895449999516,
+    "probabilities": {
+     "yes": 0.9969314932823181,
+     "no": 0.001726697664707899,
+     "maybe": 0.0013418004382401705
+    },
+    "label_mass": 0.999872088432312
+   }
+  ]
+ }
+}
