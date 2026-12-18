@@ -1,6 +1,6 @@
 # TP4 · PubMedQA with Qwen2.5-1.5B-Instruct
 
-**Ayah Kacimi · Lachi Elhadja Khadidja**  
+**Kacimi El Hassani Amina Ayah · Lachi Elhadja Khadidja**  
 ING5 · Generative AI · 2026/27
 
 **GRPO did not improve the pretrained baseline.** The pretrained and QLoRA-adapted models made identical decisions on all 120 validation and 140 test questions. Both got 79 test questions right, two more than always answering Yes. Neither ever predicted Maybe on the test set.
