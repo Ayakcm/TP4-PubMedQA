@@ -1,9 +1,9 @@
 # TP4 · PubMedQA with Qwen2.5-1.5B-Instruct
 
-**Lachi Elhadja Khadidja · Kacimi El Hassani Amina Ayah**  
+**Ayah Kacimi · Lachi Elhadja Khadidja**  
 ING5 · Generative AI · 2026/27
 
-**GRPO did not improve the pretrained baseline.** The two models made identical decisions on all 120 validation and 140 test questions. Both got 79 test questions right, two more than always answering Yes. Neither ever predicted Maybe on the test set.
+**GRPO did not improve the pretrained baseline.** The pretrained and QLoRA-adapted models made identical decisions on all 120 validation and 140 test questions. Both got 79 test questions right, two more than always answering Yes. Neither ever predicted Maybe on the test set.
 
 [Executed Colab notebook](https://github.com/Ayakcm/TP4-PubMedQA/blob/main/notebooks/TP4_Qwen15_T4.ipynb) · [One-minute Streamlit demo](https://github.com/Ayakcm/TP4-PubMedQA/blob/main/demo.webm) · [Hugging Face adapter](https://huggingface.co/ayahkacimi/tp4-pubmedqa-v2) · [Source](https://github.com/Ayakcm/TP4-PubMedQA)
 
@@ -49,7 +49,7 @@ Each experiment started from the same base revision. R2 changed learning rate, R
 | R3 | 1e-05 | 8 | True | 0.3490 | 80.63 | 6927.5 | 55.83% | 0.2537 |
 | R4 | 1e-05 | 16 | True | 0.3490 | 81.82 | 6967.0 | 55.83% | 0.2537 |
 
-All four tied on validation macro F1, balanced accuracy, accuracy and invalid rate. Stable ordering selected R1. The final refit used 2,179,072 trainable parameters, 72.02 seconds and 6,634 MiB peak allocated GPU memory. The refit was locked before one paired evaluation on the fresh test set. Its mean measured inference time was 118.6 ms per example in the evaluation batches.
+All four experiments tied on validation macro F1, balanced accuracy, accuracy and invalid rate. Stable ordering selected R1. The final refit used learning rate 5e-6, rank 8, natural sampling and 24 optimizer steps. Its mean binary reward was 0.4844. It used 2,179,072 trainable parameters, 72.02 seconds and 6,634 MiB peak allocated GPU memory. The refit was locked before one paired evaluation on the fresh test set. Its mean measured inference time was 118.6 ms per example in the evaluation batches.
 
 ## Interpretation
 
@@ -77,6 +77,8 @@ python -m venv .venv
 Open http://localhost:8501, select a validation example or paste a question and abstract, then click **Generate Answer**. The included adapter is checked against its saved SHA-256. On first launch the app downloads the pinned base weights (about 3 GB). No external inference service is used. To use an existing copy set TP4_BASE_DIR to its directory. For CUDA install matching PyTorch and bitsandbytes 0.48.2, then enable the sidebar option. CPU uses float32 by default. Set TP4_CPU_BF16=1 for a lower-memory CPU demo. Device precision can change predictions. The bars show relative token scores, not medical probabilities.
 
 ## Review the experiment
+
+The one-minute demo uses the final adapter on a real validation question. The video shortens the CPU wait while retaining the on-screen inference time.
 
 Open [the executed notebook](notebooks/TP4_Qwen15_T4.ipynb) to inspect the original Colab outputs without rerunning training. It includes the training source and Part B. The archive preserves the original saved outputs, including the failed promotion check. The optional automatic upload was disabled. The separate model repository documents this negative result. The submitted app adds a checksum check and an evaluation summary.
 

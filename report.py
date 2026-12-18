@@ -66,7 +66,7 @@ def export():
     cases='\n'.join(f"- PMID {r['pmid']} · {r['question']} · Gold {r['gold']}, predicted {r['predicted']}" for r in examples)
     body=f"""# TP4 · PubMedQA v2
 
-Lachi Elhadja Khadidja · Kacimi El Hassani Amina Ayah · University project · Educational use only. Never use these predictions to make clinical decisions.
+Ayah Kacimi · Lachi Elhadja Khadidja · University project · Educational use only. Never use these predictions to make clinical decisions.
 
 The model classifies an abstract and question as yes, no or maybe. All inference runs locally.
 The base is {lock['base']} at revision {lock['revision']}. Training uses TRL GRPO with PEFT NF4 QLoRA on attention Q, K, V and output projections. Each sampled single-token answer earns 1 for a correct normalized label and 0 otherwise. No other reward is used.

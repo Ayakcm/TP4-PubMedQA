@@ -16,6 +16,10 @@ if not (folder/'study.json').exists():
     st.stop()
 meta=json.loads((folder/'study.json').read_bytes())
 examples=json.loads((root/'examples.json').read_bytes())
+locked=json.loads((root/'results/final-lock.json').read_bytes())
+if meta!=locked or meta['base']!='Qwen/Qwen2.5-1.5B-Instruct':
+    st.error('The local adapter metadata does not match the final Qwen 1.5B study.')
+    st.stop()
 cuda=torch.cuda.is_available()
 with st.sidebar:
     st.subheader('Model details')
